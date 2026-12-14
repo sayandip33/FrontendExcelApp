@@ -1,1 +1,54 @@
-ohhhhhhhhhhh
+SAYANDIP SADHU
+JAVA DEVELOPER
++91-7557884457 | sayandipsadhu33@gmail.com | github.com/sayandip33 |
+linkedin.com/in/sayandip777
+CAREER SUMMARY
+hands-on experience in building and deploying scalable web and IVR applications. Skilled
+in full-stack development, RESTful API design, and agile methodologies. Recognized for
+improving system performance and enhancing customer satisfaction.
+SKILLS
+Backend: Java, Spring Boot, Spring Security, JPA, Hibernate, J2EE, Struts2, REST API, JUnit,
+Microservices, MySQL, Oracle, MongoDB, SQL Server
+Frontend: JavaScript, ReactJS, HTML, CSS, Bootstrap, JSP, VXML
+Tools & Platforms: Git, GitHub, GitLab, Maven, Eclipse, Postman, Jenkins, Docker, Log4j,
+NGINX, App Engine, AWS EC2/RDS, SonarQube, Veracode, AppDynamics, Burp Suite,
+VMAD, Splunk, 24x7, ServiceNow, Apache HTTPD, Tomcat, Twilio
+Development Methodologies: Agile (Scrum), CI/CD
+PROFESSIONAL EXPERIENCE
+Software Engineer
+Voicera Analytics Pvt. Ltd., Bangalore
+May 2023 – Present
+- Developed and maintained RESTful APIs using Spring Boot for high-traffic IVR
+applications.
+- Optimized Executor API using multithreading, improving performance by 40%.
+- Ensured 99.9% system uptime by monitoring and resolving real-time IVR flow failures
+using Splunk and Log4j.
+- Assisted in AWS deployments with EC2 and RDS, reducing setup time by 20%.
+- Collaborated with cross-functional Agile teams to deliver client-facing solutions and
+dashboards.
+Experienced Java, Spring Boot, and Microservices Backend Developer with 2.11 years of
+PROJECTS
+Help Desk IVR & Dashboard (Aug 2023 – Present)
+- Built IVR systems for BNY Mellon employees to raise incidents and route calls to skilled
+agents.
+- Designed end-to-end APIs and dashboards to control IVR menus and features.
+- Tech Stack: Java, Spring Boot, Hibernate, SQL Server, GitLab, SonarQube, Log4j, JUnit,
+Splunk
+DCV IVR & Dashboard (Jan 2024 – Present)
+- Developed IVR for 28+ clients with functionalities like PIN change, card activation, and
+lost/stolen reports.
+- Created dashboards and APIs to configure IVR flows dynamically.
+- Tech Stack: Java, Spring Boot, Oracle DB, Hibernate, Maven, Burp Suite, Log4j
+Assessment Portal (Jun 2023 – Oct 2024)
+- Designed an internal portal for evaluating candidates via online assessments before
+interviews.
+- Includes three modules: Admin UI, Assessment UI, and Backend.
+- Tech Stack: Java 8, Spring Boot, JPA, MySQL, JUnit, Maven, AWS
+EDUCATION
+Bachelor of Technology (B.Tech)
+Techno Engineering College of Banipur, Kolkata
+CERTIFICATIONS & AWARDS
+- Prime Player – Employee Recognition Award, Voicera Analytics
+- Java Certification – PSA
+- Yellow.AI Fundamentals & Developer Certification (Chatbot & IVR)
+JAVA DEVELOPER
